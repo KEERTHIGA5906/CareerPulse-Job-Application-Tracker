@@ -1,0 +1,177 @@
+[
+  {
+    "test": "UI link & button audit: /login",
+    "passed": true,
+    "detail": "OK"
+  },
+  {
+    "test": "Login page loads cleanly",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "UI link & button audit: /register",
+    "passed": true,
+    "detail": "OK"
+  },
+  {
+    "test": "User registration & redirect to dashboard",
+    "passed": true,
+    "detail": "audit_1797258454@careerpulse.dev"
+  },
+  {
+    "test": "Edit application via UI",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "Schedule interview from detail page",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "MySQL persistence verified after full backend restart",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "Delete application via confirmation dialog",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "UI link & button audit: /dashboard",
+    "passed": true,
+    "detail": "OK"
+  },
+  {
+    "test": "Demo login & dashboard real MySQL metrics",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "Light/Dark mode toggle",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "UI link & button audit: /applications",
+    "passed": true,
+    "detail": "OK"
+  },
+  {
+    "test": "Search applications by company",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "Filter applications by status",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "Sort applications alphabetically",
+    "passed": true,
+    "detail": "Airbnb"
+  },
+  {
+    "test": "Pagination to page 2",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "UI link & button audit: /applications/:id",
+    "passed": true,
+    "detail": "OK"
+  },
+  {
+    "test": "Application detail page",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "UI link & button audit: /interviews",
+    "passed": true,
+    "detail": "OK"
+  },
+  {
+    "test": "Interviews page",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "UI link & button audit: /calendar",
+    "passed": true,
+    "detail": "OK"
+  },
+  {
+    "test": "Calendar page",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "UI link & button audit: /analytics",
+    "passed": true,
+    "detail": "OK"
+  },
+  {
+    "test": "Analytics & CSV export download",
+    "passed": true,
+    "detail": "job_applications_report.csv"
+  },
+  {
+    "test": "UI link & button audit: /notifications",
+    "passed": true,
+    "detail": "OK"
+  },
+  {
+    "test": "Notifications & reminders page",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "UI link & button audit: /settings",
+    "passed": true,
+    "detail": "OK"
+  },
+  {
+    "test": "Profile & settings page",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "Mobile responsive dashboard (390px)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "Mobile responsive applications (390px)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "Tablet responsive dashboard (768px)",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "test": "Zero uncaught browser page errors",
+    "passed": true,
+    "detail": "0 errors"
+  },
+  {
+    "test": "Zero browser console errors",
+    "passed": true,
+    "detail": "0 errors"
+  },
+  {
+    "test": "Zero HTTP 5xx responses",
+    "passed": true,
+    "detail": "0 5xx responses"
+  },
+  {
+    "test": "Zero unhandled Python tracebacks in backend logs",
+    "passed": true,
+    "detail": ""
+  }
+]
