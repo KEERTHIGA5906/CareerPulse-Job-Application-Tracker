@@ -153,25 +153,27 @@ export default function LoginPage() {
               </button>
             </form>
 
-            <div className="mt-5 rounded-xl border border-indigo-100 bg-indigo-50/70 p-3.5 dark:border-indigo-900/50 dark:bg-indigo-950/30">
-              <div className="flex items-center justify-between gap-3">
-                <div>
-                  <p className="text-xs font-semibold text-indigo-900 dark:text-indigo-200">
-                    Evaluation Demo Account
-                  </p>
-                  <p className="mt-0.5 text-[11px] text-indigo-700/80 dark:text-indigo-300/80">
-                    alex.morgan@careerpulse.dev / DemoPass@123
-                  </p>
+            {(import.meta.env.DEV || import.meta.env.VITE_ENABLE_DEMO_HINT === 'true') && (
+              <div className="mt-5 rounded-xl border border-indigo-100 bg-indigo-50/70 p-3.5 dark:border-indigo-900/50 dark:bg-indigo-950/30">
+                <div className="flex items-center justify-between gap-3">
+                  <div>
+                    <p className="text-xs font-semibold text-indigo-900 dark:text-indigo-200">
+                      Evaluation Demo Account
+                    </p>
+                    <p className="mt-0.5 text-[11px] text-indigo-700/80 dark:text-indigo-300/80">
+                      alex.morgan@careerpulse.dev / DemoPass@123
+                    </p>
+                  </div>
+                  <button
+                    type="button"
+                    onClick={fillDemoCredentials}
+                    className="shrink-0 rounded-lg bg-white px-2.5 py-1.5 text-xs font-semibold text-indigo-700 shadow-subtle ring-1 ring-indigo-200 transition hover:bg-indigo-50 dark:bg-slate-800 dark:text-indigo-300 dark:ring-indigo-800"
+                  >
+                    Fill Demo
+                  </button>
                 </div>
-                <button
-                  type="button"
-                  onClick={fillDemoCredentials}
-                  className="shrink-0 rounded-lg bg-white px-2.5 py-1.5 text-xs font-semibold text-indigo-700 shadow-subtle ring-1 ring-indigo-200 transition hover:bg-indigo-50 dark:bg-slate-800 dark:text-indigo-300 dark:ring-indigo-800"
-                >
-                  Fill Demo
-                </button>
               </div>
-            </div>
+            )}
           </div>
 
           <p className="text-center text-sm text-slate-600 dark:text-slate-400">

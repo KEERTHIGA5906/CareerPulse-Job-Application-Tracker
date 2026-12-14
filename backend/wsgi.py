@@ -10,6 +10,6 @@ with app.app_context():
 
 if __name__ == "__main__":
     host = os.getenv("BACKEND_HOST", "0.0.0.0")
-    port = int(os.getenv("BACKEND_PORT", "5000"))
+    port = int(os.getenv("PORT") or os.getenv("BACKEND_PORT", "5000"))
     print(f"Starting CareerPulse production WSGI server on http://{host}:{port}")
     serve(app, host=host, port=port, threads=6)

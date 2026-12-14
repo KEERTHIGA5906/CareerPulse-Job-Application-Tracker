@@ -1,6 +1,5 @@
 import os
 import sys
-from urllib.parse import quote_plus
 import pymysql
 from dotenv import load_dotenv
 
@@ -11,6 +10,9 @@ load_dotenv(os.path.join(BACKEND_DIR, ".env"))
 
 
 def ensure_database(db_name):
+    if os.getenv("DATABASE_URL"):
+        # Managed cloud databases typically pre-create the target database
+        return
     conn = pymysql.connect(
         host=os.getenv("DB_HOST", "127.0.0.1"),
         port=int(os.getenv("DB_PORT", "3306")),
@@ -30,18 +32,20 @@ def ensure_database(db_name):
 
 
 def init_schema():
+    env_name = os.getenv("FLASK_ENV", "development")
     main_db = os.getenv("DB_NAME", "job_application_tracker")
     test_db = os.getenv("TEST_DB_NAME", "job_application_tracker_test")
     ensure_database(main_db)
-    ensure_database(test_db)
+    if env_name == "development":
+        ensure_database(test_db)
 
     from app import create_app
     from app.extensions import db
 
-    app = create_app("development")
+    app = create_app(env_name)
     with app.app_context():
         db.create_all()
-        print(f"Database tables initialized successfully in `{main_db}`.")
+        print(f"Database tables initialized successfully ({env_name}).")
 
 
 if __name__ == "__main__":

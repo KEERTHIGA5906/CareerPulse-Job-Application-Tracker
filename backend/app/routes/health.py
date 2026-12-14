@@ -1,4 +1,4 @@
-from flask import Blueprint, jsonify
+from flask import Blueprint, current_app, jsonify
 from sqlalchemy import text
 from app.extensions import db
 
@@ -17,5 +17,7 @@ def health_check():
             "status": "ok" if db_status == "connected" else "degraded",
             "database": db_status,
             "service": "job-application-tracker-api",
+            "environment": current_app.config.get("ENV_NAME", "production"),
+            "debug": bool(current_app.config.get("DEBUG", False)),
         }
     ), (200 if db_status == "connected" else 503)

@@ -16,9 +16,14 @@ def create_app(config_name=None):
 
     db.init_app(app)
 
+    raw_origins = (
+        os.getenv("CORS_ORIGINS")
+        or os.getenv("FRONTEND_ORIGIN")
+        or app.config.get("FRONTEND_URL", "*")
+    )
     allowed_origins = [
-        origin.strip()
-        for origin in os.getenv("CORS_ORIGINS", app.config.get("FRONTEND_URL", "*")).split(",")
+        origin.strip().rstrip("/")
+        for origin in raw_origins.split(",")
         if origin.strip()
     ]
     CORS(
